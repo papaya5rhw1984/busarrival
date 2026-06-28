@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 서울 TOPIS 버스 도착정보 API는 http(평문)만 제공 →
+     해당 도메인만 cleartext 허용. 전체 cleartext 허용은 금지. -->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">ws.bus.go.kr</domain>
+    </domain-config>
+</network-security-config>
